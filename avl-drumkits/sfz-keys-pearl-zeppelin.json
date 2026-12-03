@@ -1,0 +1,4 @@
+{
+  "kit": "AVL Black Pearl and Red Zeppelin, 2023 repack (SFZ): the keys that are not General MIDI. 0: no DrumPersona piece (a choke, the swish, a third crash): the piece on that General MIDI key does not play it.",
+  "keys": { "35": 31, "47": 48, "48": 0, "50": 0, "52": 0, "58": 0, "60": 0, "61": 70, "62": 52 }
+}

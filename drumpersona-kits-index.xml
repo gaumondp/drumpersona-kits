@@ -1,0 +1,244 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- The kits of drumpersona-kits, as DrumPersona reads them (Kit Library, the kit picker).
+
+     What becomes what in DrumPersona:
+     - <Collection>: one folder of this repository and its author, licence and source page. The
+       Kit Library shows the licence once per collection before installing (never in the list).
+     - <Kit>: one file of the releases. The Kit Library lists it by its name and size, under
+       "Drum kits" (nature="drums") or "Percussion" (nature="percussion"), "Installed" once it is.
+       format="sf2" (the default): a SoundFont, url ending in .sf2. Installed, it makes one kit
+       of DrumPersona per preset (below), listed in the kit picker under "SoundFont (.sf2)" (or
+       "SoundFont percussion (.sf2)" for nature="percussion"), in a sub-menu named after the
+       <Kit>'s name: two files that both have a "Standard" stay apart.
+       format="sfz": an SFZ kit, url ending in .zip, the archive holding the .sfz (named by
+       sfz="", its path in the archive) and every file it uses. Installed, it makes one kit,
+       under "SFZ (.sfz)" (or "SFZ percussion (.sfz)"); its group/off_by become choke groups.
+     - <Preset bank="" preset="">: the presets of the file that become kits, in this order, each
+       under its own name in the file. None listed: every preset of the file's drum bank (128,
+       else 127, else 120). List them when a file has variants nobody picks (MuseScore General's
+       Standard 1 to 7) or presets that are not drum kits (sound effects).
+     - <Key piece="" key="">: only the pieces whose key is not the General MIDI one (none="true":
+       no sound). A pad with no sound is left out of the kit, so the drummer's automatic
+       stand-in plays instead (a crash for a missing china). A percussion slot (HandDrum1Bass ..
+       HandDrum4Mute, Perc1Main .. Perc8Alt) is in no General MIDI kit: a Key on one adds it,
+       and label="" names the instrument on its pad ("Darbuka"), 1 to 40 characters.
+     A kit's id never changes and is never reused; its sha256 changes with a new version. -->
+<KitIndex schemaVersion="1" revision="1" updated="2026-12-03">
+  <Collection id="avl-drumkits" name="AVL Drumkits" author="Glen MacArthur" licence="CC-BY-SA-3.0"
+              source="https://www.bandshed.net/avldrumkits/">
+    <Kit format="sfz" id="nemfgz5n" name="Black Pearl" nature="drums" sfz="BLACK_PEARL_2023_repack/Black_Pearl_2023_repack.sfz" sha256="1ab43270ce4ea5d8794e98b158210a566e431d7e76646ef778ebabafba807609" size="14176289" url="https://github.com/gaumondp/drumpersona-kits/releases/download/avl-drumkits-sfz-2023/BLACK_PEARL_2023_repack.zip">
+      <Key none="true" piece="Kick2"/>
+      <Key none="true" piece="HighTom"/>
+      <Key key="47" piece="HighMidTom"/>
+      <Key none="true" piece="LowMidTom"/>
+      <Key key="62" piece="China"/>
+      <Key none="true" piece="Bongo"/>
+      <Key key="61" piece="Maracas"/>
+      <Key key="35" piece="Sticks"/>
+    </Kit>
+    <Kit format="sfz" id="3nqmfnn7" name="Red Zeppelin" nature="drums" sfz="RED_ZEPPELIN_2023_repack/Red_Zeppelin_2023_repack.sfz" sha256="9f5c5e5a76decae7eb63b2242f91a51210e91f7e5bb57587352c544721b1012f" size="17853157" url="https://github.com/gaumondp/drumpersona-kits/releases/download/avl-drumkits-sfz-2023/RED_ZEPPELIN_2023_repack.zip">
+      <Key none="true" piece="Kick2"/>
+      <Key none="true" piece="HighTom"/>
+      <Key key="47" piece="HighMidTom"/>
+      <Key none="true" piece="LowMidTom"/>
+      <Key key="62" piece="China"/>
+      <Key none="true" piece="Bongo"/>
+      <Key key="61" piece="Maracas"/>
+      <Key key="35" piece="Sticks"/>
+    </Kit>
+    <Kit format="sfz" id="x87v6yec" name="Blonde Bop" nature="drums" sfz="BLONDE_BOP_SFZ/BLONDE_BOP.sfz" sha256="a89629acd89a888e628bc790e1d3406bb03f6b9ad9b7f634298b23d79c8c5d2d" size="18894879" url="https://github.com/gaumondp/drumpersona-kits/releases/download/avl-drumkits-sfz-2023/BLONDE_BOP_SFZ.zip">
+      <Key none="true" piece="Kick2"/>
+      <Key none="true" piece="HighTom"/>
+      <Key key="47" piece="HighMidTom"/>
+      <Key none="true" piece="LowMidTom"/>
+      <Key key="60" piece="China"/>
+      <Key none="true" piece="Bongo"/>
+      <Key key="61" piece="Maracas"/>
+      <Key key="35" piece="Sticks"/>
+    </Kit>
+    <Kit format="sfz" id="e9crw7fh" name="Blonde Bop HR" nature="drums" sfz="BLONDE_BOP_HR_SFZ/BLONDE_BOP_HR.sfz" sha256="761c2b7492d2793662d76b6f2b89a72ac48fb547d6e5d4d0561bbdea28aa1468" size="16892964" url="https://github.com/gaumondp/drumpersona-kits/releases/download/avl-drumkits-sfz-2023/BLONDE_BOP_HR_SFZ.zip">
+      <Key none="true" piece="Kick2"/>
+      <Key none="true" piece="HighTom"/>
+      <Key key="47" piece="HighMidTom"/>
+      <Key none="true" piece="LowMidTom"/>
+      <Key key="60" piece="China"/>
+      <Key none="true" piece="Bongo"/>
+      <Key key="61" piece="Maracas"/>
+      <Key key="35" piece="Sticks"/>
+    </Kit>
+    <Kit format="sfz" id="f7sdamnv" name="Buskmans Holiday" nature="percussion" sfz="BUSKMANS_HOLIDAY_SFZ/Buskmans_Holiday.sfz" sha256="ed0108935710e210df1b016229167045fc025212df40082f34bf5061d6b9be82" size="21738818" url="https://github.com/gaumondp/drumpersona-kits/releases/download/avl-drumkits-sfz-2023/BUSKMANS_HOLIDAY_SFZ.zip">
+      <Key none="true" piece="Kick"/>
+      <Key none="true" piece="Kick2"/>
+      <Key none="true" piece="Snare"/>
+      <Key none="true" piece="SnareRimshot"/>
+      <Key none="true" piece="SideStick"/>
+      <Key none="true" piece="ClosedHat"/>
+      <Key none="true" piece="PedalHat"/>
+      <Key none="true" piece="OpenHat"/>
+      <Key none="true" piece="HighTom"/>
+      <Key none="true" piece="HighMidTom"/>
+      <Key none="true" piece="LowMidTom"/>
+      <Key none="true" piece="LowTom"/>
+      <Key none="true" piece="FloorTom"/>
+      <Key none="true" piece="LowFloorTom"/>
+      <Key none="true" piece="Ride"/>
+      <Key none="true" piece="RideBell"/>
+      <Key none="true" piece="China"/>
+      <Key none="true" piece="Splash"/>
+      <Key key="51" piece="Cowbell"/>
+      <Key key="44" piece="Tambourine"/>
+      <Key key="45" piece="CongaHigh"/>
+      <Key key="41" piece="CongaLow"/>
+      <Key key="42" piece="Maracas"/>
+      <Key key="48" piece="Claves"/>
+      <Key key="35" piece="Sticks"/>
+      <Key none="true" piece="Snare2"/>
+      <Key key="36" label="Cajón" piece="HandDrum1Bass"/>
+      <Key key="40" label="Cajón" piece="HandDrum1Open"/>
+      <Key key="38" label="Cajón" piece="HandDrum1Slap"/>
+      <Key key="41" label="Conga" piece="HandDrum2Bass"/>
+      <Key key="43" label="Conga" piece="HandDrum2Open"/>
+      <Key key="45" label="Small conga" piece="HandDrum3Bass"/>
+      <Key key="47" label="Small conga" piece="HandDrum3Open"/>
+      <Key key="37" label="Finger snaps" piece="Perc1Main"/>
+      <Key key="46" label="Tambourine" piece="Perc2Main"/>
+      <Key key="52" label="Foot stomp" piece="Perc3Main"/>
+      <Key key="53" label="Bucket" piece="Perc4Main"/>
+      <Key key="54" label="Bell tree" piece="Perc5Main"/>
+      <Key key="55" label="Bell tree" piece="Perc5Alt"/>
+    </Kit>
+  </Collection>
+  <Collection id="freepats-muldjordkit" name="MuldjordKit (FreePats)" author="Lars Muldjord, FreePats"
+              licence="CC-BY-4.0" source="https://freepats.zenvoid.org/Percussion/acoustic-drum-kit.html">
+    <Kit format="sfz" id="5yz7h1cb" name="MuldjordKit" nature="drums" sfz="MuldjordKit SFZ+FLAC-20201018/MuldjordKit 20201018.sfz" sha256="5cb2996c86d3b4df89e83ad753247a23944e9bc39e5e83c9f9b3fcff3c94fbeb" size="165138558" url="https://github.com/gaumondp/drumpersona-kits/releases/download/freepats-muldjordkit-sfz-2020-10-18/MuldjordKit-SFZ-FLAC-20201018.zip">
+      <Key key="48" piece="Kick"/>
+      <Key key="49" piece="Kick2"/>
+      <Key key="50" piece="Snare"/>
+      <Key key="51" piece="SnareRimshot"/>
+      <Key key="52" piece="ClosedHat"/>
+      <Key key="53" piece="OpenHat"/>
+      <Key key="61" piece="HighTom"/>
+      <Key key="62" piece="HighMidTom"/>
+      <Key key="63" piece="LowTom"/>
+      <Key key="64" piece="FloorTom"/>
+      <Key key="54" piece="Ride"/>
+      <Key key="55" piece="RideBell"/>
+      <Key key="58" piece="Crash1"/>
+      <Key key="59" piece="Crash2"/>
+      <Key key="60" piece="China"/>
+      <Key none="true" piece="Splash"/>
+      <Key none="true" piece="Cowbell"/>
+      <Key none="true" piece="Tambourine"/>
+      <Key none="true" piece="CongaHigh"/>
+      <Key none="true" piece="CongaLow"/>
+      <Key none="true" piece="Bongo"/>
+      <Key none="true" piece="Timbale"/>
+    </Kit>
+  </Collection>
+  <Collection id="freepats-colombo" name="ColomboADK (FreePats)" author="Marcos Guglielmetti, FreePats"
+              licence="GPL-2.0-or-later" source="https://github.com/freepats/colomboADK">
+    <Kit format="sfz" id="rfkrz2g9" name="ColomboADK" nature="drums" sfz="ColomboADK FreePats SFZ+FLAC-20200530/ColomboADK FreePats 20200530.sfz" sha256="0edda210eacb342e39e0f33e611c6bab6fce49fbd5a947a78d0f1d707ef2f5ff" size="9441658" url="https://github.com/gaumondp/drumpersona-kits/releases/download/freepats-colombo-sfz-2020-05-30/ColomboADK-FreePats-SFZ-FLAC-20200530.zip">
+      <Key key="48" piece="Kick"/>
+      <Key key="51" piece="Snare"/>
+      <Key key="52" piece="SnareRimshot"/>
+      <Key key="49" piece="SideStick"/>
+      <Key key="57" piece="ClosedHat"/>
+      <Key key="58" piece="OpenHat"/>
+      <Key none="true" piece="HighTom"/>
+      <Key key="56" piece="HighMidTom"/>
+      <Key key="55" piece="LowTom"/>
+      <Key key="54" piece="FloorTom"/>
+      <Key key="62" piece="Ride"/>
+      <Key key="63" piece="RideBell"/>
+      <Key key="61" piece="Crash1"/>
+      <Key key="64" piece="Crash2"/>
+      <Key none="true" piece="China"/>
+      <Key none="true" piece="Splash"/>
+      <Key none="true" piece="Cowbell"/>
+      <Key none="true" piece="Tambourine"/>
+      <Key none="true" piece="CongaHigh"/>
+      <Key none="true" piece="CongaLow"/>
+      <Key none="true" piece="Bongo"/>
+      <Key none="true" piece="Timbale"/>
+      <Key none="true" piece="Cabasa"/>
+      <Key none="true" piece="Agogo"/>
+    </Kit>
+  </Collection>
+  <Collection id="freepats-world-percussion" name="World Percussion (FreePats)" author="FreePats"
+              licence="CC0-1.0" source="https://github.com/freepats/world-percussion">
+    <Kit format="sfz" id="1vw3x27z" name="World Percussion" nature="percussion" sfz="WorldPercussion SFZ+FLAC-20200905/WorldPercussion 20200905.sfz" sha256="9055eb274ad97a873328fadc90e900aa15d20a57041250a795756e694694435b" size="7027957" url="https://github.com/gaumondp/drumpersona-kits/releases/download/freepats-world-percussion-sfz-2020-09-05/WorldPercussion-SFZ-FLAC-20200905.zip">
+      <Key none="true" piece="HighTom"/>
+      <Key none="true" piece="HighMidTom"/>
+      <Key none="true" piece="Ride"/>
+      <Key none="true" piece="RideBell"/>
+      <Key none="true" piece="Crash1"/>
+      <Key none="true" piece="Crash2"/>
+      <Key none="true" piece="China"/>
+      <Key none="true" piece="Splash"/>
+      <Key none="true" piece="Cowbell"/>
+      <Key key="57" piece="Tambourine"/>
+      <Key key="52" piece="Bongo"/>
+      <Key none="true" piece="Timbale"/>
+      <Key key="67" piece="Maracas"/>
+      <Key none="true" piece="Cabasa"/>
+      <Key key="60" piece="Claves"/>
+      <Key none="true" piece="Agogo"/>
+      <Key key="59" piece="HandClap"/>
+      <Key key="69" label="Darbuka" piece="HandDrum1Bass"/>
+      <Key key="70" label="Darbuka" piece="HandDrum1Open"/>
+      <Key key="71" label="Darbuka" piece="HandDrum1Slap"/>
+      <Key key="50" label="Cajón" piece="HandDrum2Bass"/>
+      <Key key="48" label="Cajón" piece="HandDrum2Open"/>
+      <Key key="49" label="Cajón" piece="HandDrum2Slap"/>
+      <Key key="53" label="Bongo" piece="HandDrum3Bass"/>
+      <Key key="52" label="Bongo" piece="HandDrum3Open"/>
+      <Key key="51" label="Bongo" piece="HandDrum3Mute"/>
+      <Key key="54" label="Egg shaker" piece="Perc1Main"/>
+      <Key key="55" label="Egg shaker" piece="Perc1Alt"/>
+      <Key key="61" label="Castanets" piece="Perc2Main"/>
+      <Key key="57" label="Tambourine" piece="Perc3Main"/>
+      <Key key="58" label="Tambourine" piece="Perc3Alt"/>
+      <Key key="67" label="Maracas" piece="Perc4Main"/>
+      <Key key="68" label="Maracas" piece="Perc4Alt"/>
+    </Kit>
+  </Collection>
+  <Collection id="tabla" name="Tabla" author="mmiron (Marius Miron)"
+              licence="CC0-1.0" source="https://freesound.org/people/mmiron/packs/8162/">
+    <Kit format="sfz" id="5v7fqkpe" name="Tabla" nature="percussion" sfz="Tabla/Tabla.sfz" sha256="480aaae5aacaba199ab1f09d973026c2e4ad26fa2dd6352eb2b99512844ac230" size="1443602" url="https://github.com/gaumondp/drumpersona-kits/releases/download/tabla-1.0/Tabla.zip">
+      <Key key="96" label="Tun" piece="HandDrum1Bass"/>
+      <Key key="97" label="Na" piece="HandDrum1Open"/>
+      <Key key="98" label="Te" piece="HandDrum1Slap"/>
+      <Key key="99" label="Re" piece="HandDrum1Mute"/>
+      <Key key="100" label="Ghe" piece="HandDrum2Bass"/>
+      <Key key="101" label="Ghe open" piece="HandDrum2Open"/>
+      <Key key="102" label="Ke" piece="HandDrum2Slap"/>
+      <Key key="103" label="Dhec" piece="HandDrum2Mute"/>
+    </Kit>
+  </Collection>
+  <Collection id="generaluser-gs" name="GeneralUser GS" author="S. Christian Collins"
+              licence="LicenseRef-GeneralUser-GS-2.0" originNotGuaranteed="true"
+              source="https://www.schristiancollins.com/generaluser.php">
+    <Kit id="0sxsz30y" name="GeneralUser GS 2.0.3" nature="drums" size="32319396"
+         sha256="9575028c7a1f589f5770fccc8cff2734566af40cd26ed836944e9a5152688cfe"
+         url="https://github.com/gaumondp/drumpersona-kits/releases/download/generaluser-gs-2.0.3/GeneralUser-GS-2.0.3.sf2">
+      <!-- The drum kits, without SFX (sound effects) and CM-64/32L (an old synthesizer's map). -->
+      <Preset bank="128" preset="0"/><Preset bank="128" preset="1"/><Preset bank="128" preset="2"/>
+      <Preset bank="128" preset="8"/><Preset bank="128" preset="16"/><Preset bank="128" preset="24"/>
+      <Preset bank="128" preset="25"/><Preset bank="128" preset="26"/><Preset bank="128" preset="32"/>
+      <Preset bank="128" preset="40"/><Preset bank="128" preset="48"/>
+    </Kit>
+  </Collection>
+  <Collection id="musescore-general" name="MuseScore General" author="S. Christian Collins, Frank Wen (FluidR3)"
+              licence="MIT" originNotGuaranteed="true"
+              source="https://ftp.osuosl.org/pub/musescore/soundfont/MuseScore_General/">
+    <Kit id="e2ny61n9" name="MuseScore General 0.2" nature="drums" size="21256182"
+         sha256="68b108ac7d919e8d01681a42da383fbdf34a97224a98d754a27775b19422fefc"
+         url="https://github.com/gaumondp/drumpersona-kits/releases/download/musescore-general-drums-0.2/MuseScore_General-Drums-0.2.sf2">
+      <!-- The eight main kits; the file also has their variants (Standard 1 to 7, Room 1 to 7,
+           Power 1 to 3, Jazz 1 to 4, Brush 1 and 2) and marching instruments, a few keys each. -->
+      <Preset bank="128" preset="0"/><Preset bank="128" preset="8"/><Preset bank="128" preset="16"/>
+      <Preset bank="128" preset="24"/><Preset bank="128" preset="25"/><Preset bank="128" preset="32"/>
+      <Preset bank="128" preset="40"/><Preset bank="128" preset="48"/>
+    </Kit>
+  </Collection>
+</KitIndex>

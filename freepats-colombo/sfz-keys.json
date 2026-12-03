@@ -1,0 +1,8 @@
+{
+  "kit": "ColomboADK (FreePats 2020-05-30), SFZ: the General MIDI map; the sounds with no DrumPersona piece (side stick 2, dry snare, semi-open and long open hats, 20-inch cup, tom double strokes) are not played (0) rather than put on percussion slots.",
+  "keys": {
+    "48": 36, "49": 37, "50": 0, "51": 38, "52": 40, "53": 0, "54": 43, "55": 45,
+    "56": 48, "57": 42, "58": 46, "59": 0, "60": 0, "61": 49, "62": 51, "63": 53,
+    "64": 57, "65": 59, "66": 0, "67": 0, "68": 0, "69": 0
+  }
+}

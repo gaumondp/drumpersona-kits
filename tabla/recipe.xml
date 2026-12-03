@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Tabla: strokes of the "tabla bols" pack by mmiron (Freesound pack 8162, CC0), as Sonic Pi ships
+     them (etc/samples/tabla_*.flac); build.sh downloads them into samples/. Dayan on hand drum 1,
+     bayan on hand drum 2. The recipe format: DrumPersona, src/dp_synth/include/dp_synth/kit_recipe.hpp.
+     Groups: 1 the bayan's closed strokes cut 2 its ringing ghe (a palm); 3 the dayan's closed strokes
+     cut 4 its open ones (a finger on the syahi). -->
+<KitRecipe name="Tabla" folder="Tabla" nature="percussion" author="mmiron (Marius Miron)" licence="CC0-1.0"
+           source="https://freesound.org/people/mmiron/packs/8162/">
+  <!-- Dayan (the small, tuned drum) -->
+  <Sound key="96" piece="HandDrum1Bass" label="Tun" rmsDb="-14" veltrack="70" group="4" offBy="3" offMs="30">
+    <Sample file="samples/tabla_tun1.flac"/>
+    <Sample file="samples/tabla_tun2.flac"/>
+    <Sample file="samples/tabla_tun3.flac"/>
+  </Sound>
+  <Sound key="97" piece="HandDrum1Open" label="Na" rmsDb="-18" veltrack="70" group="4" offBy="3" offMs="30">
+    <Sample file="samples/tabla_na.flac"/>
+    <Sample file="samples/tabla_tas1.flac"/>
+    <Sample file="samples/tabla_tas2.flac"/>
+    <Sample file="samples/tabla_tas3.flac"/>
+  </Sound>
+  <Sound key="98" piece="HandDrum1Slap" label="Te" rmsDb="-20" veltrack="70" group="3">
+    <Sample file="samples/tabla_te1.flac"/>
+    <Sample file="samples/tabla_te2.flac"/>
+    <Sample file="samples/tabla_te_ne.flac"/>
+    <Sample file="samples/tabla_te_m.flac"/>
+  </Sound>
+  <Sound key="99" piece="HandDrum1Mute" label="Re" rmsDb="-22" veltrack="70" group="3">
+    <Sample file="samples/tabla_re.flac"/>
+  </Sound>
+  <!-- Bayan (the bass drum) -->
+  <Sound key="100" piece="HandDrum2Bass" label="Ghe" rmsDb="-12" veltrack="70" group="2" offBy="1" offMs="40">
+    <Sample file="samples/tabla_ghe4.flac"/>
+    <Sample file="samples/tabla_ghe8.flac"/>
+    <Sample file="samples/tabla_ghe1.flac"/>
+  </Sound>
+  <Sound key="101" piece="HandDrum2Open" label="Ghe open" rmsDb="-12" veltrack="70" group="2" offBy="1" offMs="40">
+    <Sample file="samples/tabla_ghe2.flac"/>
+    <Sample file="samples/tabla_ghe3.flac"/>
+    <Sample file="samples/tabla_ghe7.flac"/>
+  </Sound>
+  <Sound key="102" piece="HandDrum2Slap" label="Ke" rmsDb="-16" veltrack="70" group="1">
+    <Sample file="samples/tabla_ke1.flac"/>
+    <Sample file="samples/tabla_ke2.flac"/>
+    <Sample file="samples/tabla_ke3.flac"/>
+  </Sound>
+  <Sound key="103" piece="HandDrum2Mute" label="Dhec" rmsDb="-18" veltrack="70" group="1">
+    <Sample file="samples/tabla_dhec.flac"/>
+  </Sound>
+</KitRecipe>
