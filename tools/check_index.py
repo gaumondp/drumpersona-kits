@@ -32,7 +32,8 @@ MAX_SIZE = 1 << 30
 PIECES = {"Kick", "Kick2", "Snare", "SnareRimshot", "SideStick", "ClosedHat", "PedalHat", "OpenHat", "HighTom",
           "HighMidTom", "LowMidTom", "LowTom", "FloorTom", "LowFloorTom", "Ride", "RideBell", "Crash1", "Crash2",
           "China", "Splash", "Cowbell", "Tambourine", "Triangle", "CongaHigh", "CongaLow", "Bongo", "Timbale",
-          "Maracas", "Cabasa", "Claves", "Guiro", "Agogo", "WoodBlock", "HandClap", "Sticks", "Snare2"}
+          "Maracas", "Cabasa", "Claves", "Guiro", "Agogo", "WoodBlock", "HandClap", "Sticks", "Snare2",
+          "HalfOpenHat", "Ride2", "Rototom1", "Rototom2", "Rototom3", "Rototom4", "BrushTap", "BrushSweep"}
 # The percussion slots: four hand drums of four sounds, eight percussions of two.
 PIECES |= {f"HandDrum{d}{s}" for d in range(1, 5) for s in ("Bass", "Open", "Slap", "Mute")}
 PIECES |= {f"Perc{p}{s}" for p in range(1, 9) for s in ("Main", "Alt")}
