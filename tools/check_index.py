@@ -37,6 +37,11 @@ PIECES = {"Kick", "Kick2", "Snare", "SnareRimshot", "SideStick", "ClosedHat", "P
 PIECES |= {f"HandDrum{d}{s}" for d in range(1, 5) for s in ("Bass", "Open", "Slap", "Mute")}
 PIECES |= {f"Perc{p}{s}" for p in range(1, 9) for s in ("Main", "Alt")}
 MAX_LABEL = 40
+# DrumPersona's style families (each style's family=""): a kit's families="" names some of them, so the
+# drummers its styles suggest are suggested the kit. Keep this list the same as DrumPersona's styles.
+FAMILIES = {"Rock 50s-60s", "Rock 70s", "Rock 80s & New Wave", "Rock 90s-today", "Prog", "Metal",
+            "Electronic & Hip-Hop", "Soul, Funk & Gospel", "Blues & Roots", "Jazz & Fusion", "Latin & Brazilian",
+            "Caribbean & African", "Polyrhythms"}
 
 
 def check(root):
@@ -90,9 +95,22 @@ def check(root):
             size = kit.get("size") or ""
             if not size.isdigit() or not 0 < int(size) <= MAX_SIZE:
                 findings.append(f"{where}: size must be 1 byte to 1 GB")
+            # pieces="": what the kit plays (dp_kit_build measures it); families="": the style families it suits.
+            plays = (kit.get("pieces") or "").split()
+            for p in plays:
+                if p not in PIECES:
+                    findings.append(f"{where}: pieces names an unknown piece {p}")
+            families = [f for f in (kit.get("families") or "").split("|")] if kit.get("families") else []
+            for f in families:
+                if f not in FAMILIES:
+                    findings.append(f"{where}: {f!r} is not one of DrumPersona's style families")
+            if len(set(families)) != len(families):
+                findings.append(f"{where}: a family is named twice")
             for key in kit.findall("Key"):
                 if key.get("piece") not in PIECES:
                     findings.append(f"{where}: unknown piece {key.get('piece')}")
+                elif plays and key.get("none") != "true" and key.get("piece") not in plays:
+                    findings.append(f"{where}: a Key maps {key.get('piece')}, which pieces does not list")
                 if key.get("none") != "true" and not (key.get("key") or "").isdigit():
                     findings.append(f"{where}: a Key needs key=\"0..127\" or none=\"true\"")
                 elif key.get("none") != "true" and int(key.get("key")) > 127:

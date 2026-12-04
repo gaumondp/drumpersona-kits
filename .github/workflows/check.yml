@@ -1,0 +1,26 @@
+# Check the index and the README on every push and pull request: the rules DrumPersona holds the
+# index to, its tests, the README's table written from it, and every file a release asset of the
+# size the index says.
+name: check
+# A new kit's release is made before the commit that lists it reaches kits (its files must exist
+# first), so only kits and pull requests are checked, not a branch pushed to tag a release on.
+on:
+  push:
+    branches: [kits]
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  index:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: The rules' tests
+        run: python3 tools/test_check_index.py
+      - name: The index
+        run: python3 tools/check_index.py
+      - name: The README's table
+        run: python3 tools/write_readme.py --check
+      - name: The release files
+        run: python3 tools/check_index.py --remote

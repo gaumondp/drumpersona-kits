@@ -21,8 +21,8 @@ LICENCE_NAMES = {"CC0-1.0": "CC0", "CC-BY-3.0": "CC BY 3.0", "CC-BY-4.0": "CC BY
 
 def table():
     root = ET.parse(os.path.join(ROOT, "drumpersona-kits-index.xml")).getroot()
-    lines = ["| Kit | Collection | Author | Licence | What it is | Format | Size | File |",
-             "|---|---|---|---|---|---|---|---|"]
+    lines = ["| Kit | Collection | Author | Licence | What it is | Suits | Format | Size | File |",
+             "|---|---|---|---|---|---|---|---|---|"]
     for col in root.findall("Collection"):
         licence = LICENCE_NAMES.get(col.get("licence"), col.get("licence"))
         if col.get("originNotGuaranteed") == "true":
@@ -33,8 +33,10 @@ def table():
             what = "drum kit" if kit.get("nature") == "drums" else "percussion"
             fmt = "SFZ" if kit.get("format") == "sfz" else "SoundFont"
             name = urllib.parse.unquote(url.rsplit("/", 1)[1])
+            # " · " between them: a family may hold a comma ("Soul, Funk & Gospel").
+            suits = " · ".join((kit.get("families") or "").split("|")) if kit.get("families") else "—"
             lines.append(f"| {kit.get('name')} | [{col.get('name')}]({col.get('id')}/) | {col.get('author')} | {licence} "
-                         f"| {what} | {fmt} | {mb} MB | [{name}]({url}) |")
+                         f"| {what} | {suits} | {fmt} | {mb} MB | [{name}]({url}) |")
     return "\n".join(lines)
 
 

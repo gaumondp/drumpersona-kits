@@ -28,20 +28,20 @@ below is written from it by `tools/write_readme.py`, and `tools/check_index.py`
 checks it (`--remote`: against the releases; `--sha DIR`: against the files).
 
 <!-- kits:begin -->
-| Kit | Collection | Author | Licence | What it is | Format | Size | File |
-|---|---|---|---|---|---|---|---|
-| Black Pearl | [AVL Drumkits](avl-drumkits/) | Glen MacArthur | CC BY-SA 3.0 | drum kit | SFZ | 14 MB | [BLACK_PEARL_2023_repack.zip](https://github.com/gaumondp/drumpersona-kits/releases/download/avl-drumkits-sfz-2023/BLACK_PEARL_2023_repack.zip) |
-| Red Zeppelin | [AVL Drumkits](avl-drumkits/) | Glen MacArthur | CC BY-SA 3.0 | drum kit | SFZ | 17 MB | [RED_ZEPPELIN_2023_repack.zip](https://github.com/gaumondp/drumpersona-kits/releases/download/avl-drumkits-sfz-2023/RED_ZEPPELIN_2023_repack.zip) |
-| Blonde Bop | [AVL Drumkits](avl-drumkits/) | Glen MacArthur | CC BY-SA 3.0 | drum kit | SFZ | 18 MB | [BLONDE_BOP_SFZ.zip](https://github.com/gaumondp/drumpersona-kits/releases/download/avl-drumkits-sfz-2023/BLONDE_BOP_SFZ.zip) |
-| Blonde Bop HR | [AVL Drumkits](avl-drumkits/) | Glen MacArthur | CC BY-SA 3.0 | drum kit | SFZ | 16 MB | [BLONDE_BOP_HR_SFZ.zip](https://github.com/gaumondp/drumpersona-kits/releases/download/avl-drumkits-sfz-2023/BLONDE_BOP_HR_SFZ.zip) |
-| Buskmans Holiday | [AVL Drumkits](avl-drumkits/) | Glen MacArthur | CC BY-SA 3.0 | percussion | SFZ | 21 MB | [BUSKMANS_HOLIDAY_SFZ.zip](https://github.com/gaumondp/drumpersona-kits/releases/download/avl-drumkits-sfz-2023/BUSKMANS_HOLIDAY_SFZ.zip) |
-| Salamander Drumkit | [Salamander Drumkit](salamander-drumkit/) | Alexander Holm | CC BY-SA 3.0 | drum kit | SFZ | 251 MB | [SalamanderDrumkit.zip](https://github.com/gaumondp/drumpersona-kits/releases/download/salamander-drumkit-2012/SalamanderDrumkit.zip) |
-| MuldjordKit | [MuldjordKit (FreePats)](freepats-muldjordkit/) | Lars Muldjord, FreePats | CC BY 4.0 | drum kit | SFZ | 157 MB | [MuldjordKit-SFZ-FLAC-20201018.zip](https://github.com/gaumondp/drumpersona-kits/releases/download/freepats-muldjordkit-sfz-2020-10-18/MuldjordKit-SFZ-FLAC-20201018.zip) |
-| ColomboADK | [ColomboADK (FreePats)](freepats-colombo/) | Marcos Guglielmetti, FreePats | GPL-2.0-or-later | drum kit | SFZ | 9 MB | [ColomboADK-FreePats-SFZ-FLAC-20200530.zip](https://github.com/gaumondp/drumpersona-kits/releases/download/freepats-colombo-sfz-2020-05-30/ColomboADK-FreePats-SFZ-FLAC-20200530.zip) |
-| World Percussion | [World Percussion (FreePats)](freepats-world-percussion/) | FreePats | CC0 | percussion | SFZ | 7 MB | [WorldPercussion-SFZ-FLAC-20200905.zip](https://github.com/gaumondp/drumpersona-kits/releases/download/freepats-world-percussion-sfz-2020-09-05/WorldPercussion-SFZ-FLAC-20200905.zip) |
-| Tabla | [Tabla](tabla/) | mmiron (Marius Miron) | CC0 | percussion | SFZ | 1 MB | [Tabla.zip](https://github.com/gaumondp/drumpersona-kits/releases/download/tabla-1.0/Tabla.zip) |
-| GeneralUser GS 2.0.3 | [GeneralUser GS](generaluser-gs/) | S. Christian Collins | GeneralUser GS License v2.0 (sample origin not guaranteed) | drum kit | SoundFont | 31 MB | [GeneralUser-GS-2.0.3.sf2](https://github.com/gaumondp/drumpersona-kits/releases/download/generaluser-gs-2.0.3/GeneralUser-GS-2.0.3.sf2) |
-| MuseScore General 0.2 | [MuseScore General](musescore-general/) | S. Christian Collins, Frank Wen (FluidR3) | MIT (sample origin not guaranteed) | drum kit | SoundFont | 20 MB | [MuseScore_General-Drums-0.2.sf2](https://github.com/gaumondp/drumpersona-kits/releases/download/musescore-general-drums-0.2/MuseScore_General-Drums-0.2.sf2) |
+| Kit | Collection | Author | Licence | What it is | Suits | Format | Size | File |
+|---|---|---|---|---|---|---|---|---|
+| Black Pearl | [AVL Drumkits](avl-drumkits/) | Glen MacArthur | CC BY-SA 3.0 | drum kit | Rock 50s-60s · Rock 70s · Blues & Roots · Soul, Funk & Gospel · Caribbean & African | SFZ | 14 MB | [BLACK_PEARL_2023_repack.zip](https://github.com/gaumondp/drumpersona-kits/releases/download/avl-drumkits-sfz-2023/BLACK_PEARL_2023_repack.zip) |
+| Red Zeppelin | [AVL Drumkits](avl-drumkits/) | Glen MacArthur | CC BY-SA 3.0 | drum kit | Rock 70s · Rock 80s & New Wave · Prog · Blues & Roots | SFZ | 17 MB | [RED_ZEPPELIN_2023_repack.zip](https://github.com/gaumondp/drumpersona-kits/releases/download/avl-drumkits-sfz-2023/RED_ZEPPELIN_2023_repack.zip) |
+| Blonde Bop | [AVL Drumkits](avl-drumkits/) | Glen MacArthur | CC BY-SA 3.0 | drum kit | Jazz & Fusion · Latin & Brazilian · Blues & Roots | SFZ | 18 MB | [BLONDE_BOP_SFZ.zip](https://github.com/gaumondp/drumpersona-kits/releases/download/avl-drumkits-sfz-2023/BLONDE_BOP_SFZ.zip) |
+| Blonde Bop HR | [AVL Drumkits](avl-drumkits/) | Glen MacArthur | CC BY-SA 3.0 | drum kit | Jazz & Fusion · Latin & Brazilian · Blues & Roots | SFZ | 16 MB | [BLONDE_BOP_HR_SFZ.zip](https://github.com/gaumondp/drumpersona-kits/releases/download/avl-drumkits-sfz-2023/BLONDE_BOP_HR_SFZ.zip) |
+| Buskmans Holiday | [AVL Drumkits](avl-drumkits/) | Glen MacArthur | CC BY-SA 3.0 | percussion | Latin & Brazilian · Caribbean & African | SFZ | 21 MB | [BUSKMANS_HOLIDAY_SFZ.zip](https://github.com/gaumondp/drumpersona-kits/releases/download/avl-drumkits-sfz-2023/BUSKMANS_HOLIDAY_SFZ.zip) |
+| Salamander Drumkit | [Salamander Drumkit](salamander-drumkit/) | Alexander Holm | CC BY-SA 3.0 | drum kit | Rock 90s-today · Rock 70s · Prog · Polyrhythms | SFZ | 251 MB | [SalamanderDrumkit.zip](https://github.com/gaumondp/drumpersona-kits/releases/download/salamander-drumkit-2012/SalamanderDrumkit.zip) |
+| MuldjordKit | [MuldjordKit (FreePats)](freepats-muldjordkit/) | Lars Muldjord, FreePats | CC BY 4.0 | drum kit | Metal · Rock 90s-today · Prog | SFZ | 157 MB | [MuldjordKit-SFZ-FLAC-20201018.zip](https://github.com/gaumondp/drumpersona-kits/releases/download/freepats-muldjordkit-sfz-2020-10-18/MuldjordKit-SFZ-FLAC-20201018.zip) |
+| ColomboADK | [ColomboADK (FreePats)](freepats-colombo/) | Marcos Guglielmetti, FreePats | GPL-2.0-or-later | drum kit | Rock 90s-today · Rock 70s · Blues & Roots | SFZ | 9 MB | [ColomboADK-FreePats-SFZ-FLAC-20200530.zip](https://github.com/gaumondp/drumpersona-kits/releases/download/freepats-colombo-sfz-2020-05-30/ColomboADK-FreePats-SFZ-FLAC-20200530.zip) |
+| World Percussion | [World Percussion (FreePats)](freepats-world-percussion/) | FreePats | CC0 | percussion | Latin & Brazilian · Caribbean & African | SFZ | 7 MB | [WorldPercussion-SFZ-FLAC-20200905.zip](https://github.com/gaumondp/drumpersona-kits/releases/download/freepats-world-percussion-sfz-2020-09-05/WorldPercussion-SFZ-FLAC-20200905.zip) |
+| Tabla | [Tabla](tabla/) | mmiron (Marius Miron) | CC0 | percussion | — | SFZ | 1 MB | [Tabla.zip](https://github.com/gaumondp/drumpersona-kits/releases/download/tabla-1.0/Tabla.zip) |
+| GeneralUser GS 2.0.3 | [GeneralUser GS](generaluser-gs/) | S. Christian Collins | GeneralUser GS License v2.0 (sample origin not guaranteed) | drum kit | Electronic & Hip-Hop · Rock 80s & New Wave · Soul, Funk & Gospel | SoundFont | 31 MB | [GeneralUser-GS-2.0.3.sf2](https://github.com/gaumondp/drumpersona-kits/releases/download/generaluser-gs-2.0.3/GeneralUser-GS-2.0.3.sf2) |
+| MuseScore General 0.2 | [MuseScore General](musescore-general/) | S. Christian Collins, Frank Wen (FluidR3) | MIT (sample origin not guaranteed) | drum kit | Electronic & Hip-Hop · Rock 80s & New Wave · Soul, Funk & Gospel | SoundFont | 20 MB | [MuseScore_General-Drums-0.2.sf2](https://github.com/gaumondp/drumpersona-kits/releases/download/musescore-general-drums-0.2/MuseScore_General-Drums-0.2.sf2) |
 <!-- kits:end -->
 
 An SFZ kit keeps its author's keys. Where they are not the General MIDI ones,
@@ -82,7 +82,16 @@ A kit is added only when:
    recordings, the recordings are downloaded unchanged by a script that checks
    their SHA-256, and a `recipe.xml` beside it says how they play;
 3. its source page, the file's date, its licence and its SHA-256 are recorded in
-   its collection's folder, with the licence text.
+   its collection's folder, with the licence text;
+4. its `<Kit>` says what it plays and what it suits: `pieces="..."`, the
+   pieces `dp_kit_build` measured (it prints them), and, for a drum kit,
+   `families="..."`, the DrumPersona style families it is made for (the
+   *Suits* column above). DrumPersona suggests a kit to the drummers of those
+   styles, and to a percussionist by the pieces it plays.
+
+`tools/check_index.py` holds the index to these rules (`tools/test_check_index.py`
+tests it), and a check runs them on every push to `kits` and every pull request,
+with the README's table and the release files.
 
 When a file holds many presets of which only some are kits worth picking (variants
 for compatibility, sound effects), its `<Kit>` lists the ones DrumPersona installs
