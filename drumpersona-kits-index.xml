@@ -72,7 +72,7 @@
       <Key key="61" piece="Maracas"/>
       <Key key="35" piece="Sticks"/>
     </Kit>
-    <Kit pieces="Kick Snare SnareRimshot SideStick ClosedHat PedalHat OpenHat HighMidTom LowTom FloorTom LowFloorTom Ride RideBell Crash1 Crash2 China Splash Cowbell Tambourine Maracas HandClap Snare2 Rototom1 Rototom2 Rototom3" families="Rock 70s|Rock 80s &amp; New Wave|Prog|Jazz &amp; Fusion" format="sfz" id="agyx51vw" name="Black Pearl 5pc" nature="drums" sfz="Black_Pearl_5pc/Black_Pearl_5pc.sfz" sha256="b07917893cc57bcbef2fd1b6e810edeb370616fd00ea872006e4726445557010" size="7872486" url="https://github.com/gaumondp/drumpersona-kits/releases/download/avl-drumkits-1.1/Black_Pearl_5pc.zip">
+    <Kit pieces="Kick Snare SnareRimshot SideStick ClosedHat PedalHat OpenHat HighMidTom LowTom FloorTom LowFloorTom Ride RideBell Crash1 Crash2 China Splash Cowbell Tambourine Maracas HandClap Snare2 Rototom1 Rototom2 Rototom3" families="Rock 70s|Rock 80s &amp; New Wave|Prog" format="sfz" id="agyx51vw" name="Black Pearl 5pc" nature="drums" sfz="Black_Pearl_5pc/Black_Pearl_5pc.sfz" sha256="b07917893cc57bcbef2fd1b6e810edeb370616fd00ea872006e4726445557010" size="7872486" url="https://github.com/gaumondp/drumpersona-kits/releases/download/avl-drumkits-1.1/Black_Pearl_5pc.zip">
       <Key none="true" piece="HighTom"/>
       <Key key="47" piece="HighMidTom"/>
       <Key none="true" piece="LowMidTom"/>
