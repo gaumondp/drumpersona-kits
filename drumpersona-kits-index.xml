@@ -22,11 +22,17 @@
        stand-in plays instead (a crash for a missing china). A percussion slot (HandDrum1Bass ..
        HandDrum4Mute, Perc1Main .. Perc8Alt) is in no General MIDI kit: a Key on one adds it,
        and label="" names the instrument on its pad ("Darbuka"), 1 to 40 characters.
+     - pieces="Kick Snare ...": the pieces the kit plays, measured by dp_kit_build (absent: a
+       General MIDI drum kit). families="Rock 70s|Jazz &amp; Fusion": the style families it suits,
+       as DrumPersona's styles name them. With them DrumPersona suggests, for the drummer chosen,
+       the kits that suit it, installed or not: a percussionist by the share of its hits a kit
+       plays (first on a pad named after its instrument, label=""), a drummer by the families of
+       the styles that suggest it.
      A kit's id never changes and is never reused; its sha256 changes with a new version. -->
-<KitIndex schemaVersion="1" revision="1" updated="2026-12-03">
+<KitIndex schemaVersion="1" revision="2" updated="2026-12-03">
   <Collection id="avl-drumkits" name="AVL Drumkits" author="Glen MacArthur" licence="CC-BY-SA-3.0"
               source="https://www.bandshed.net/avldrumkits/">
-    <Kit format="sfz" id="nemfgz5n" name="Black Pearl" nature="drums" sfz="BLACK_PEARL_2023_repack/Black_Pearl_2023_repack.sfz" sha256="1ab43270ce4ea5d8794e98b158210a566e431d7e76646ef778ebabafba807609" size="14176289" url="https://github.com/gaumondp/drumpersona-kits/releases/download/avl-drumkits-sfz-2023/BLACK_PEARL_2023_repack.zip">
+    <Kit pieces="Kick Snare SnareRimshot SideStick ClosedHat PedalHat OpenHat HighMidTom LowTom FloorTom LowFloorTom Ride RideBell Crash1 Crash2 China Splash Cowbell Tambourine Maracas HandClap Sticks Snare2" families="Rock 50s-60s|Rock 70s|Blues &amp; Roots|Soul, Funk &amp; Gospel|Caribbean &amp; African" format="sfz" id="nemfgz5n" name="Black Pearl" nature="drums" sfz="BLACK_PEARL_2023_repack/Black_Pearl_2023_repack.sfz" sha256="1ab43270ce4ea5d8794e98b158210a566e431d7e76646ef778ebabafba807609" size="14176289" url="https://github.com/gaumondp/drumpersona-kits/releases/download/avl-drumkits-sfz-2023/BLACK_PEARL_2023_repack.zip">
       <Key none="true" piece="Kick2"/>
       <Key none="true" piece="HighTom"/>
       <Key key="47" piece="HighMidTom"/>
@@ -36,7 +42,7 @@
       <Key key="61" piece="Maracas"/>
       <Key key="35" piece="Sticks"/>
     </Kit>
-    <Kit format="sfz" id="3nqmfnn7" name="Red Zeppelin" nature="drums" sfz="RED_ZEPPELIN_2023_repack/Red_Zeppelin_2023_repack.sfz" sha256="9f5c5e5a76decae7eb63b2242f91a51210e91f7e5bb57587352c544721b1012f" size="17853157" url="https://github.com/gaumondp/drumpersona-kits/releases/download/avl-drumkits-sfz-2023/RED_ZEPPELIN_2023_repack.zip">
+    <Kit pieces="Kick Snare SnareRimshot SideStick ClosedHat PedalHat OpenHat HighMidTom LowTom FloorTom LowFloorTom Ride RideBell Crash1 Crash2 China Splash Cowbell Tambourine Maracas HandClap Sticks Snare2" families="Rock 70s|Rock 80s &amp; New Wave|Prog|Blues &amp; Roots" format="sfz" id="3nqmfnn7" name="Red Zeppelin" nature="drums" sfz="RED_ZEPPELIN_2023_repack/Red_Zeppelin_2023_repack.sfz" sha256="9f5c5e5a76decae7eb63b2242f91a51210e91f7e5bb57587352c544721b1012f" size="17853157" url="https://github.com/gaumondp/drumpersona-kits/releases/download/avl-drumkits-sfz-2023/RED_ZEPPELIN_2023_repack.zip">
       <Key none="true" piece="Kick2"/>
       <Key none="true" piece="HighTom"/>
       <Key key="47" piece="HighMidTom"/>
@@ -46,7 +52,7 @@
       <Key key="61" piece="Maracas"/>
       <Key key="35" piece="Sticks"/>
     </Kit>
-    <Kit format="sfz" id="x87v6yec" name="Blonde Bop" nature="drums" sfz="BLONDE_BOP_SFZ/BLONDE_BOP.sfz" sha256="a89629acd89a888e628bc790e1d3406bb03f6b9ad9b7f634298b23d79c8c5d2d" size="18894879" url="https://github.com/gaumondp/drumpersona-kits/releases/download/avl-drumkits-sfz-2023/BLONDE_BOP_SFZ.zip">
+    <Kit pieces="Kick Snare SnareRimshot SideStick ClosedHat PedalHat OpenHat HighMidTom LowTom FloorTom LowFloorTom Ride RideBell Crash1 Crash2 China Splash Cowbell Tambourine Maracas HandClap Sticks Snare2" families="Jazz &amp; Fusion|Latin &amp; Brazilian|Blues &amp; Roots" format="sfz" id="x87v6yec" name="Blonde Bop" nature="drums" sfz="BLONDE_BOP_SFZ/BLONDE_BOP.sfz" sha256="a89629acd89a888e628bc790e1d3406bb03f6b9ad9b7f634298b23d79c8c5d2d" size="18894879" url="https://github.com/gaumondp/drumpersona-kits/releases/download/avl-drumkits-sfz-2023/BLONDE_BOP_SFZ.zip">
       <Key none="true" piece="Kick2"/>
       <Key none="true" piece="HighTom"/>
       <Key key="47" piece="HighMidTom"/>
@@ -56,7 +62,7 @@
       <Key key="61" piece="Maracas"/>
       <Key key="35" piece="Sticks"/>
     </Kit>
-    <Kit format="sfz" id="e9crw7fh" name="Blonde Bop HR" nature="drums" sfz="BLONDE_BOP_HR_SFZ/BLONDE_BOP_HR.sfz" sha256="761c2b7492d2793662d76b6f2b89a72ac48fb547d6e5d4d0561bbdea28aa1468" size="16892964" url="https://github.com/gaumondp/drumpersona-kits/releases/download/avl-drumkits-sfz-2023/BLONDE_BOP_HR_SFZ.zip">
+    <Kit pieces="Kick Snare SnareRimshot SideStick ClosedHat PedalHat OpenHat HighMidTom LowTom FloorTom LowFloorTom Ride RideBell Crash1 Crash2 China Splash Cowbell Tambourine Maracas HandClap Sticks Snare2" families="Jazz &amp; Fusion|Latin &amp; Brazilian|Blues &amp; Roots" format="sfz" id="e9crw7fh" name="Blonde Bop HR" nature="drums" sfz="BLONDE_BOP_HR_SFZ/BLONDE_BOP_HR.sfz" sha256="761c2b7492d2793662d76b6f2b89a72ac48fb547d6e5d4d0561bbdea28aa1468" size="16892964" url="https://github.com/gaumondp/drumpersona-kits/releases/download/avl-drumkits-sfz-2023/BLONDE_BOP_HR_SFZ.zip">
       <Key none="true" piece="Kick2"/>
       <Key none="true" piece="HighTom"/>
       <Key key="47" piece="HighMidTom"/>
@@ -66,7 +72,7 @@
       <Key key="61" piece="Maracas"/>
       <Key key="35" piece="Sticks"/>
     </Kit>
-    <Kit format="sfz" id="f7sdamnv" name="Buskmans Holiday" nature="percussion" sfz="BUSKMANS_HOLIDAY_SFZ/Buskmans_Holiday.sfz" sha256="ed0108935710e210df1b016229167045fc025212df40082f34bf5061d6b9be82" size="21738818" url="https://github.com/gaumondp/drumpersona-kits/releases/download/avl-drumkits-sfz-2023/BUSKMANS_HOLIDAY_SFZ.zip">
+    <Kit pieces="Crash1 Cowbell Tambourine CongaHigh CongaLow Maracas Claves HandClap Sticks HandDrum1Bass HandDrum1Open HandDrum1Slap HandDrum2Bass HandDrum2Open HandDrum3Bass HandDrum3Open Perc1Main Perc2Main Perc3Main Perc4Main Perc5Main Perc5Alt" families="Latin &amp; Brazilian|Caribbean &amp; African" format="sfz" id="f7sdamnv" name="Buskmans Holiday" nature="percussion" sfz="BUSKMANS_HOLIDAY_SFZ/Buskmans_Holiday.sfz" sha256="ed0108935710e210df1b016229167045fc025212df40082f34bf5061d6b9be82" size="21738818" url="https://github.com/gaumondp/drumpersona-kits/releases/download/avl-drumkits-sfz-2023/BUSKMANS_HOLIDAY_SFZ.zip">
       <Key none="true" piece="Kick"/>
       <Key none="true" piece="Kick2"/>
       <Key none="true" piece="Snare"/>
@@ -108,9 +114,34 @@
       <Key key="55" label="Bell tree" piece="Perc5Alt"/>
     </Kit>
   </Collection>
+  <Collection id="salamander-drumkit" name="Salamander Drumkit" author="Alexander Holm" licence="CC-BY-SA-3.0"
+              source="https://rytmenpinne.wordpress.com/salamander-drumkit/">
+    <Kit pieces="Kick Kick2 Snare SideStick ClosedHat PedalHat OpenHat LowTom FloorTom Ride RideBell Crash1 Crash2 China Splash Cowbell Snare2" families="Rock 90s-today|Rock 70s|Prog|Polyrhythms" format="sfz" id="4qkz8w2d" name="Salamander Drumkit" nature="drums" sfz="SalamanderDrumkit/ALL.sfz" sha256="3b05153fe6573d8df9b74122c65359199c0c7f0fb9faf4de4df9afd0a652b92a" size="263495950" url="https://github.com/gaumondp/drumpersona-kits/releases/download/salamander-drumkit-2012/SalamanderDrumkit.zip">
+      <Key key="35" piece="Kick"/>
+      <Key key="36" piece="Kick2"/>
+      <Key key="40" piece="Snare"/>
+      <Key none="true" piece="SnareRimshot"/>
+      <Key key="41" piece="SideStick"/>
+      <Key none="true" piece="HighTom"/>
+      <Key none="true" piece="HighMidTom"/>
+      <Key none="true" piece="LowMidTom"/>
+      <Key none="true" piece="LowFloorTom"/>
+      <Key key="52" piece="Ride"/>
+      <Key key="55" piece="Crash1"/>
+      <Key key="59" piece="China"/>
+      <Key key="63" piece="Splash"/>
+      <Key key="47" piece="Cowbell"/>
+      <Key none="true" piece="Tambourine"/>
+      <Key none="true" piece="CongaHigh"/>
+      <Key none="true" piece="CongaLow"/>
+      <Key none="true" piece="Bongo"/>
+      <Key none="true" piece="HandClap"/>
+      <Key key="38" piece="Snare2"/>
+    </Kit>
+  </Collection>
   <Collection id="freepats-muldjordkit" name="MuldjordKit (FreePats)" author="Lars Muldjord, FreePats"
               licence="CC-BY-4.0" source="https://freepats.zenvoid.org/Percussion/acoustic-drum-kit.html">
-    <Kit format="sfz" id="5yz7h1cb" name="MuldjordKit" nature="drums" sfz="MuldjordKit SFZ+FLAC-20201018/MuldjordKit 20201018.sfz" sha256="5cb2996c86d3b4df89e83ad753247a23944e9bc39e5e83c9f9b3fcff3c94fbeb" size="165138558" url="https://github.com/gaumondp/drumpersona-kits/releases/download/freepats-muldjordkit-sfz-2020-10-18/MuldjordKit-SFZ-FLAC-20201018.zip">
+    <Kit pieces="Kick Kick2 Snare SnareRimshot ClosedHat OpenHat HighTom HighMidTom LowTom FloorTom Ride RideBell Crash1 Crash2 China" families="Metal|Rock 90s-today|Prog" format="sfz" id="5yz7h1cb" name="MuldjordKit" nature="drums" sfz="MuldjordKit SFZ+FLAC-20201018/MuldjordKit 20201018.sfz" sha256="5cb2996c86d3b4df89e83ad753247a23944e9bc39e5e83c9f9b3fcff3c94fbeb" size="165138558" url="https://github.com/gaumondp/drumpersona-kits/releases/download/freepats-muldjordkit-sfz-2020-10-18/MuldjordKit-SFZ-FLAC-20201018.zip">
       <Key key="48" piece="Kick"/>
       <Key key="49" piece="Kick2"/>
       <Key key="50" piece="Snare"/>
@@ -137,7 +168,7 @@
   </Collection>
   <Collection id="freepats-colombo" name="ColomboADK (FreePats)" author="Marcos Guglielmetti, FreePats"
               licence="GPL-2.0-or-later" source="https://github.com/freepats/colomboADK">
-    <Kit format="sfz" id="rfkrz2g9" name="ColomboADK" nature="drums" sfz="ColomboADK FreePats SFZ+FLAC-20200530/ColomboADK FreePats 20200530.sfz" sha256="0edda210eacb342e39e0f33e611c6bab6fce49fbd5a947a78d0f1d707ef2f5ff" size="9441658" url="https://github.com/gaumondp/drumpersona-kits/releases/download/freepats-colombo-sfz-2020-05-30/ColomboADK-FreePats-SFZ-FLAC-20200530.zip">
+    <Kit pieces="Kick Snare SnareRimshot SideStick ClosedHat OpenHat HighMidTom LowTom FloorTom Ride RideBell Crash1 Crash2" families="Rock 90s-today|Rock 70s|Blues &amp; Roots" format="sfz" id="rfkrz2g9" name="ColomboADK" nature="drums" sfz="ColomboADK FreePats SFZ+FLAC-20200530/ColomboADK FreePats 20200530.sfz" sha256="0edda210eacb342e39e0f33e611c6bab6fce49fbd5a947a78d0f1d707ef2f5ff" size="9441658" url="https://github.com/gaumondp/drumpersona-kits/releases/download/freepats-colombo-sfz-2020-05-30/ColomboADK-FreePats-SFZ-FLAC-20200530.zip">
       <Key key="48" piece="Kick"/>
       <Key key="51" piece="Snare"/>
       <Key key="52" piece="SnareRimshot"/>
@@ -166,7 +197,7 @@
   </Collection>
   <Collection id="freepats-world-percussion" name="World Percussion (FreePats)" author="FreePats"
               licence="CC0-1.0" source="https://github.com/freepats/world-percussion">
-    <Kit format="sfz" id="1vw3x27z" name="World Percussion" nature="percussion" sfz="WorldPercussion SFZ+FLAC-20200905/WorldPercussion 20200905.sfz" sha256="9055eb274ad97a873328fadc90e900aa15d20a57041250a795756e694694435b" size="7027957" url="https://github.com/gaumondp/drumpersona-kits/releases/download/freepats-world-percussion-sfz-2020-09-05/WorldPercussion-SFZ-FLAC-20200905.zip">
+    <Kit pieces="Tambourine CongaHigh CongaLow Bongo Maracas Claves HandClap HandDrum1Bass HandDrum1Open HandDrum1Slap HandDrum2Bass HandDrum2Open HandDrum2Slap HandDrum3Bass HandDrum3Open HandDrum3Mute Perc1Main Perc1Alt Perc2Main Perc3Main Perc3Alt Perc4Main Perc4Alt" families="Latin &amp; Brazilian|Caribbean &amp; African" format="sfz" id="1vw3x27z" name="World Percussion" nature="percussion" sfz="WorldPercussion SFZ+FLAC-20200905/WorldPercussion 20200905.sfz" sha256="9055eb274ad97a873328fadc90e900aa15d20a57041250a795756e694694435b" size="7027957" url="https://github.com/gaumondp/drumpersona-kits/releases/download/freepats-world-percussion-sfz-2020-09-05/WorldPercussion-SFZ-FLAC-20200905.zip">
       <Key none="true" piece="HighTom"/>
       <Key none="true" piece="HighMidTom"/>
       <Key none="true" piece="Ride"/>
@@ -204,7 +235,7 @@
   </Collection>
   <Collection id="tabla" name="Tabla" author="mmiron (Marius Miron)"
               licence="CC0-1.0" source="https://freesound.org/people/mmiron/packs/8162/">
-    <Kit format="sfz" id="5v7fqkpe" name="Tabla" nature="percussion" sfz="Tabla/Tabla.sfz" sha256="480aaae5aacaba199ab1f09d973026c2e4ad26fa2dd6352eb2b99512844ac230" size="1443602" url="https://github.com/gaumondp/drumpersona-kits/releases/download/tabla-1.0/Tabla.zip">
+    <Kit pieces="HandDrum1Bass HandDrum1Open HandDrum1Slap HandDrum1Mute HandDrum2Bass HandDrum2Open HandDrum2Slap HandDrum2Mute" format="sfz" id="5v7fqkpe" name="Tabla" nature="percussion" sfz="Tabla/Tabla.sfz" sha256="480aaae5aacaba199ab1f09d973026c2e4ad26fa2dd6352eb2b99512844ac230" size="1443602" url="https://github.com/gaumondp/drumpersona-kits/releases/download/tabla-1.0/Tabla.zip">
       <Key key="96" label="Tun" piece="HandDrum1Bass"/>
       <Key key="97" label="Na" piece="HandDrum1Open"/>
       <Key key="98" label="Te" piece="HandDrum1Slap"/>
@@ -218,7 +249,7 @@
   <Collection id="generaluser-gs" name="GeneralUser GS" author="S. Christian Collins"
               licence="LicenseRef-GeneralUser-GS-2.0" originNotGuaranteed="true"
               source="https://www.schristiancollins.com/generaluser.php">
-    <Kit id="0sxsz30y" name="GeneralUser GS 2.0.3" nature="drums" size="32319396"
+    <Kit families="Electronic &amp; Hip-Hop|Rock 80s &amp; New Wave|Soul, Funk &amp; Gospel" id="0sxsz30y" name="GeneralUser GS 2.0.3" nature="drums" size="32319396"
          sha256="9575028c7a1f589f5770fccc8cff2734566af40cd26ed836944e9a5152688cfe"
          url="https://github.com/gaumondp/drumpersona-kits/releases/download/generaluser-gs-2.0.3/GeneralUser-GS-2.0.3.sf2">
       <!-- The drum kits, without SFX (sound effects) and CM-64/32L (an old synthesizer's map). -->
@@ -231,7 +262,7 @@
   <Collection id="musescore-general" name="MuseScore General" author="S. Christian Collins, Frank Wen (FluidR3)"
               licence="MIT" originNotGuaranteed="true"
               source="https://ftp.osuosl.org/pub/musescore/soundfont/MuseScore_General/">
-    <Kit id="e2ny61n9" name="MuseScore General 0.2" nature="drums" size="21256182"
+    <Kit families="Electronic &amp; Hip-Hop|Rock 80s &amp; New Wave|Soul, Funk &amp; Gospel" id="e2ny61n9" name="MuseScore General 0.2" nature="drums" size="21256182"
          sha256="68b108ac7d919e8d01681a42da383fbdf34a97224a98d754a27775b19422fefc"
          url="https://github.com/gaumondp/drumpersona-kits/releases/download/musescore-general-drums-0.2/MuseScore_General-Drums-0.2.sf2">
       <!-- The eight main kits; the file also has their variants (Standard 1 to 7, Room 1 to 7,

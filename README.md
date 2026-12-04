@@ -35,6 +35,7 @@ checks it (`--remote`: against the releases; `--sha DIR`: against the files).
 | Blonde Bop | [AVL Drumkits](avl-drumkits/) | Glen MacArthur | CC BY-SA 3.0 | drum kit | SFZ | 18 MB | [BLONDE_BOP_SFZ.zip](https://github.com/gaumondp/drumpersona-kits/releases/download/avl-drumkits-sfz-2023/BLONDE_BOP_SFZ.zip) |
 | Blonde Bop HR | [AVL Drumkits](avl-drumkits/) | Glen MacArthur | CC BY-SA 3.0 | drum kit | SFZ | 16 MB | [BLONDE_BOP_HR_SFZ.zip](https://github.com/gaumondp/drumpersona-kits/releases/download/avl-drumkits-sfz-2023/BLONDE_BOP_HR_SFZ.zip) |
 | Buskmans Holiday | [AVL Drumkits](avl-drumkits/) | Glen MacArthur | CC BY-SA 3.0 | percussion | SFZ | 21 MB | [BUSKMANS_HOLIDAY_SFZ.zip](https://github.com/gaumondp/drumpersona-kits/releases/download/avl-drumkits-sfz-2023/BUSKMANS_HOLIDAY_SFZ.zip) |
+| Salamander Drumkit | [Salamander Drumkit](salamander-drumkit/) | Alexander Holm | CC BY-SA 3.0 | drum kit | SFZ | 251 MB | [SalamanderDrumkit.zip](https://github.com/gaumondp/drumpersona-kits/releases/download/salamander-drumkit-2012/SalamanderDrumkit.zip) |
 | MuldjordKit | [MuldjordKit (FreePats)](freepats-muldjordkit/) | Lars Muldjord, FreePats | CC BY 4.0 | drum kit | SFZ | 157 MB | [MuldjordKit-SFZ-FLAC-20201018.zip](https://github.com/gaumondp/drumpersona-kits/releases/download/freepats-muldjordkit-sfz-2020-10-18/MuldjordKit-SFZ-FLAC-20201018.zip) |
 | ColomboADK | [ColomboADK (FreePats)](freepats-colombo/) | Marcos Guglielmetti, FreePats | GPL-2.0-or-later | drum kit | SFZ | 9 MB | [ColomboADK-FreePats-SFZ-FLAC-20200530.zip](https://github.com/gaumondp/drumpersona-kits/releases/download/freepats-colombo-sfz-2020-05-30/ColomboADK-FreePats-SFZ-FLAC-20200530.zip) |
 | World Percussion | [World Percussion (FreePats)](freepats-world-percussion/) | FreePats | CC0 | percussion | SFZ | 7 MB | [WorldPercussion-SFZ-FLAC-20200905.zip](https://github.com/gaumondp/drumpersona-kits/releases/download/freepats-world-percussion-sfz-2020-09-05/WorldPercussion-SFZ-FLAC-20200905.zip) |
@@ -59,6 +60,10 @@ the piece it names can still be redirected with **Edit kit**.
   that no DrumPersona piece plays, which the collection's README names.
 - `tabla/build.sh <dp_kit_build> <work>` builds the Tabla kit from its
   recordings and its `recipe.xml`.
+- `salamander-drumkit/build.sh <dp_kit_build> <work>` builds the Salamander
+  Drumkit from the author's archive: each sample's silence before the hit cut
+  and its end faded (`dp_kit_build --pack --trim`), three faults of its `.sfz`
+  fixed (see its README).
 - `dp_kit_build` is DrumPersona's tool (`src/plugin/tools/kit_build.cpp`,
   documented in its `tools/README.md`). Each script prints the `<Kit>` entry,
   size and SHA-256 of every file it makes.
@@ -87,7 +92,8 @@ turns each element of the index into its lists and menus is written at the top o
 
 A kit's keys are never changed in its files: the index maps them. A file may
 be **changed** here only to make it usable as a drum kit (today: the drum kits
-of MuseScore General taken out of its 216 MB bank), and only when its licence
+of MuseScore General taken out of its 216 MB bank; the Salamander Drumkit's
+samples starting on their hit and its `.sfz` faults fixed), and only when its licence
 allows changes (no ND licence). Then the original is kept unchanged next to it, the
 change is explained in the collection's README with the reason, the script that
 makes it is in the folder, and the changed file keeps the original's licence
@@ -97,12 +103,6 @@ Kits under a non-commercial (NC) or no-derivatives (ND) licence, or of unknown
 origin, are not added. When an author says the origin of some samples is not
 fully known, the kit is marked so in the table and its README. A new version of
 a collection is a new release; a published release is never changed.
-
-## For later
-
-- **Salamander Drumkit** by Alexander Holm (CC BY-SA 3.0), published in SFZ.
-  Now that kits ship as SFZ it can be added as it is; `dp_kit_build --pack`
-  will say whether DrumPersona plays its controller-driven hi-hat.
 
 ## Licence of this repository
 
