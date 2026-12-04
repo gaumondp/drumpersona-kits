@@ -29,7 +29,7 @@
        plays (first on a pad named after its instrument, label=""), a drummer by the families of
        the styles that suggest it.
      A kit's id never changes and is never reused; its sha256 changes with a new version. -->
-<KitIndex schemaVersion="1" revision="2" updated="2026-12-03">
+<KitIndex schemaVersion="1" revision="3" updated="2026-12-04">
   <Collection id="avl-drumkits" name="AVL Drumkits" author="Glen MacArthur" licence="CC-BY-SA-3.0"
               source="https://www.bandshed.net/avldrumkits/">
     <Kit pieces="Kick Snare SnareRimshot SideStick ClosedHat PedalHat OpenHat HighMidTom LowTom FloorTom LowFloorTom Ride RideBell Crash1 Crash2 China Splash Cowbell Tambourine Maracas HandClap Sticks Snare2" families="Rock 50s-60s|Rock 70s|Blues &amp; Roots|Soul, Funk &amp; Gospel|Caribbean &amp; African" format="sfz" id="nemfgz5n" name="Black Pearl" nature="drums" sfz="BLACK_PEARL_2023_repack/Black_Pearl_2023_repack.sfz" sha256="1ab43270ce4ea5d8794e98b158210a566e431d7e76646ef778ebabafba807609" size="14176289" url="https://github.com/gaumondp/drumpersona-kits/releases/download/avl-drumkits-sfz-2023/BLACK_PEARL_2023_repack.zip">
@@ -116,7 +116,7 @@
   </Collection>
   <Collection id="salamander-drumkit" name="Salamander Drumkit" author="Alexander Holm" licence="CC-BY-SA-3.0"
               source="https://rytmenpinne.wordpress.com/salamander-drumkit/">
-    <Kit pieces="Kick Kick2 Snare SideStick ClosedHat PedalHat OpenHat LowTom FloorTom Ride RideBell Crash1 Crash2 China Splash Cowbell Snare2" families="Rock 90s-today|Rock 70s|Prog|Polyrhythms" format="sfz" id="4qkz8w2d" name="Salamander Drumkit" nature="drums" sfz="SalamanderDrumkit/ALL.sfz" sha256="3b05153fe6573d8df9b74122c65359199c0c7f0fb9faf4de4df9afd0a652b92a" size="263495950" url="https://github.com/gaumondp/drumpersona-kits/releases/download/salamander-drumkit-2012/SalamanderDrumkit.zip">
+    <Kit pieces="Kick Kick2 Snare SideStick ClosedHat PedalHat OpenHat LowTom FloorTom Ride RideBell Crash1 Crash2 China Splash Cowbell Snare2 HalfOpenHat Ride2" families="Rock 90s-today|Rock 70s|Prog|Polyrhythms" format="sfz" id="4qkz8w2d" name="Salamander Drumkit" nature="drums" sfz="SalamanderDrumkit/ALL.sfz" sha256="3b05153fe6573d8df9b74122c65359199c0c7f0fb9faf4de4df9afd0a652b92a" size="263495950" url="https://github.com/gaumondp/drumpersona-kits/releases/download/salamander-drumkit-2012/SalamanderDrumkit.zip">
       <Key key="35" piece="Kick"/>
       <Key key="36" piece="Kick2"/>
       <Key key="40" piece="Snare"/>
@@ -137,6 +137,8 @@
       <Key none="true" piece="Bongo"/>
       <Key none="true" piece="HandClap"/>
       <Key key="38" piece="Snare2"/>
+      <Key cc64="60" key="42" piece="HalfOpenHat"/>
+      <Key key="48" piece="Ride2"/>
     </Kit>
   </Collection>
   <Collection id="freepats-muldjordkit" name="MuldjordKit (FreePats)" author="Lars Muldjord, FreePats"

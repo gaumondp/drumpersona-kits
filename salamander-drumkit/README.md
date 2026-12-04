@@ -83,10 +83,13 @@ The kit keeps the author's keys, which are far from General MIDI.
 | 59 | china 1 | China |
 | 63 | splash | Splash |
 | 47 | cowbell | Cowbell |
+| 48 | ride 2 | Ride2 |
+| 42 at controller 64 = 60 | half-open hi-hat (the 4th of 7) | HalfOpenHat |
+
+Key 42 holds the closed hi-hat and seven half-open ones, chosen by controller 64
+(the pedal): the HalfOpenHat pad plays the middle one (controller 64 at 60), the
+ClosedHat pad the closed one (at 0).
 
 Not played (no DrumPersona piece yet): 37 and 39 the snares with their snares
-off, 48 to 51 the second ride (its bell, its crash, its choke), 54, 56, 58 and
+off, 49 to 51 the second ride's bell, crash and choke, 54, 56, 58 and
 61 the cymbal chokes, 60 the second china, 62 a third crash, 64 the bell chime.
-Key 42 also holds seven half-open hi-hats, chosen by controller 64 (the pedal);
-DrumPersona plays its pads with the controller at 0, so key 42 plays the closed
-hi-hat and the half-open ones are not played yet.

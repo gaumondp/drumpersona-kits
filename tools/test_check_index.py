@@ -41,6 +41,11 @@ class Rules(unittest.TestCase):
         self.assertEqual(len(self.findings('pieces="Tambourine"', '<Key piece="HandDrum1Bass" key="96"/>')), 1)
         self.assertEqual(self.findings('pieces="Tambourine"', '<Key piece="Kick" none="true"/>'), [])
 
+    def test_a_key_may_play_with_a_controller(self):
+        self.assertEqual(self.findings('pieces="HalfOpenHat"', '<Key piece="HalfOpenHat" key="42" cc64="60"/>'), [])
+        for bad in ('cc64="128"', 'cc128="60"', 'cc64="x"', 'ccx="1"'):
+            self.assertEqual(len(self.findings('', f'<Key piece="HalfOpenHat" key="42" {bad}/>')), 1, bad)
+
     def test_the_shipped_index_passes(self):
         findings, kits = check_index.check(ET.parse(check_index.INDEX).getroot())
         self.assertEqual(findings, [])

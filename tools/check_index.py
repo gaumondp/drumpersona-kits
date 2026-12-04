@@ -116,6 +116,11 @@ def check(root):
                     findings.append(f"{where}: a Key needs key=\"0..127\" or none=\"true\"")
                 elif key.get("none") != "true" and int(key.get("key")) > 127:
                     findings.append(f"{where}: key above 127")
+                for name, value in key.attrib.items():
+                    # A controller the key plays with (cc64="60": the hi-hat's opening), as DrumPersona reads it.
+                    if name.startswith("cc") and not (name[2:].isdigit() and int(name[2:]) <= 127
+                                                      and value.isdigit() and int(value) <= 127):
+                        findings.append(f"{where}: a Key's controller must be cc0..cc127 at 0..127")
                 label = key.get("label")
                 if label is not None and not (0 < len(label.encode("utf-8")) <= MAX_LABEL):
                     findings.append(f"{where}: a Key's label must be 1 to {MAX_LABEL} bytes")

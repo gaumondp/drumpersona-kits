@@ -1,12 +1,12 @@
 {
-  "kit": "Salamander Drumkit (Alexander Holm, 2012), ALL.sfz: each key of the kit and the DrumPersona piece it plays, as that piece's General MIDI key, or by name when no General MIDI key names it alone (Snare2). The author's main kick (key 35, \"Kick\") and main snare (key 40, \"snare1\") play DrumPersona's Kick and Snare; his second ones play Kick2 and Snare2. 0: no DrumPersona piece (the snares-off sounds, the second ride, the chokes, a third crash, the second china, the bell chime): the piece on that General MIDI key does not play it.",
+  "kit": "Salamander Drumkit (Alexander Holm, 2012), ALL.sfz: each key of the kit and the DrumPersona piece it plays, as that piece's General MIDI key, or by name when no General MIDI key names it alone (Snare2, Ride2), with the controllers its key plays with (HalfOpenHat: key 42 at CC64 60, the author's 4th of 7 openings). The author's main kick (key 35, \"Kick\") and main snare (key 40, \"snare1\") play DrumPersona's Kick and Snare; his second ones play Kick2 and Snare2. 0: no DrumPersona piece (the snares-off sounds, the chokes, a third crash, the second china, the bell chime): the piece on that General MIDI key does not play it.",
   "keys": {
     "35": 36, "36": 35,
     "37": 0, "38": "Snare2", "39": 0, "40": 38, "41": 37,
-    "42": 42, "44": 44, "46": 46,
+    "42": [42, "HalfOpenHat cc64=60"], "44": 44, "46": 46,
     "43": 43, "45": 45,
     "47": 56,
-    "48": 0, "49": 0, "50": 0, "51": 0,
+    "48": "Ride2", "49": 0, "50": 0, "51": 0,
     "52": 51, "53": 53,
     "54": 0, "55": 49, "56": 0, "57": 57, "58": 0,
     "59": 52, "60": 0, "61": 0, "62": 0, "63": 55, "64": 0
