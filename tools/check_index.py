@@ -33,7 +33,7 @@ PIECES = {"Kick", "Kick2", "Snare", "SnareRimshot", "SideStick", "ClosedHat", "P
           "HighMidTom", "LowMidTom", "LowTom", "FloorTom", "LowFloorTom", "Ride", "RideBell", "Crash1", "Crash2",
           "China", "Splash", "Cowbell", "Tambourine", "Triangle", "CongaHigh", "CongaLow", "Bongo", "Timbale",
           "Maracas", "Cabasa", "Claves", "Guiro", "Agogo", "WoodBlock", "HandClap", "Sticks", "Snare2",
-          "HalfOpenHat", "Ride2", "Rototom1", "Rototom2", "Rototom3", "Rototom4", "BrushTap", "BrushSweep"}
+          "HalfOpenHat", "Ride2", "Rototom1", "Rototom2", "Rototom3", "Rototom4", "BrushSweep"}
 # The percussion slots: four hand drums of four sounds, eight percussions of two.
 PIECES |= {f"HandDrum{d}{s}" for d in range(1, 5) for s in ("Bass", "Open", "Slap", "Mute")}
 PIECES |= {f"Perc{p}{s}" for p in range(1, 9) for s in ("Main", "Alt")}
@@ -116,6 +116,8 @@ def check(root):
                     findings.append(f"{where}: a Key needs key=\"0..127\" or none=\"true\"")
                 elif key.get("none") != "true" and int(key.get("key")) > 127:
                     findings.append(f"{where}: key above 127")
+                if key.get("articulation") not in (None, "Brush", "Mallet"):
+                    findings.append(f"{where}: a Key's articulation must be Brush or Mallet")
                 for name, value in key.attrib.items():
                     # A controller the key plays with (cc64="60": the hi-hat's opening), as DrumPersona reads it.
                     if name.startswith("cc") and not (name[2:].isdigit() and int(name[2:]) <= 127

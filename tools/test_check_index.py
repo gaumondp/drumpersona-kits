@@ -46,6 +46,11 @@ class Rules(unittest.TestCase):
         for bad in ('cc64="128"', 'cc128="60"', 'cc64="x"', 'ccx="1"'):
             self.assertEqual(len(self.findings('', f'<Key piece="HalfOpenHat" key="42" {bad}/>')), 1, bad)
 
+    def test_a_key_may_give_a_brush_or_mallet_stroke_its_own_key(self):
+        self.assertEqual(self.findings('pieces="Snare"', '<Key piece="Snare" articulation="Brush" key="70"/>'), [])
+        self.assertEqual(len(self.findings('pieces="Snare"', '<Key piece="Snare" articulation="Flam" key="70"/>')), 1)
+        self.assertEqual(len(self.findings('pieces="Snare"', '<Key piece="Snare" articulation="Brush"/>')), 1)
+
     def test_the_shipped_index_passes(self):
         findings, kits = check_index.check(ET.parse(check_index.INDEX).getroot())
         self.assertEqual(findings, [])
