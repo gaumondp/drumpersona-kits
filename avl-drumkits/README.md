@@ -26,6 +26,15 @@ their SHA-256 and checks each kit as DrumPersona plays it.
 | `BLONDE_BOP_SFZ.zip` | same | 18 MB | `a89629acd89a888e628bc790e1d3406bb03f6b9ad9b7f634298b23d79c8c5d2d` | a jazz (bop) kit |
 | `BLONDE_BOP_HR_SFZ.zip` | same | 16 MB | `761c2b7492d2793662d76b6f2b89a72ac48fb547d6e5d4d0561bbdea28aa1468` | the same kit, "HR" variant |
 | `BUSKMANS_HOLIDAY_SFZ.zip` | same | 21 MB | `ed0108935710e210df1b016229167045fc025212df40082f34bf5061d6b9be82` | hand percussion, not a drum kit |
+| `Black_Pearl_5pc.zip` | [`avl-drumkits-1.1`](https://github.com/gaumondp/drumpersona-kits/releases/tag/avl-drumkits-1.1) | 8 MB | `b07917893cc57bcbef2fd1b6e810edeb370616fd00ea872006e4726445557010` | the 1.1 Black Pearl, 5 pieces, with three rototoms |
+
+`Black_Pearl_5pc.zip` comes from the AVL Drumkits 1.1 SFZ files kept in
+[studiorack/avl-drumkits](https://github.com/studiorack/avl-drumkits) (commit
+`b06cb2c27359cbc68a830a82bddced05bd73d1a0`, its `LICENSE`: CC BY-SA 3.0): the
+author's `Black_Pearl_5pc.sfz` unchanged, the 133 samples it names unchanged, his
+`LICENSE` and `README.md`, zipped by `dp_kit_build --pack`. It is the only AVL kit
+here with rototoms (keys 61 to 63, high to low: Rototom 1 to 3);
+`sfz-keys-black-pearl-5pc.json` is its map.
 
 ## Keys
 
@@ -59,5 +68,5 @@ the author's note-name files,
 `AVL-Drumkits-Percussion.midnam`).
 
 Not played (no DrumPersona piece yet): Black Pearl and Red Zeppelin 48, 50,
-52, 58, 59 and 60; the Blonde Bop kits 48, 50, 52, 58 and 59; Buskmans
-Holiday 50.
+52, 58, 59 and 60; the Blonde Bop kits 48, 50, 52, 58 and 59; Black Pearl 5pc
+48, 50, 52, 58 and 59 (its 60, a china, plays China); Buskmans Holiday 50.

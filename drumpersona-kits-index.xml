@@ -72,6 +72,20 @@
       <Key key="61" piece="Maracas"/>
       <Key key="35" piece="Sticks"/>
     </Kit>
+    <Kit pieces="Kick Snare SnareRimshot SideStick ClosedHat PedalHat OpenHat HighMidTom LowTom FloorTom LowFloorTom Ride RideBell Crash1 Crash2 China Splash Cowbell Tambourine Maracas HandClap Snare2 Rototom1 Rototom2 Rototom3" families="Rock 70s|Rock 80s &amp; New Wave|Prog|Jazz &amp; Fusion" format="sfz" id="agyx51vw" name="Black Pearl 5pc" nature="drums" sfz="Black_Pearl_5pc/Black_Pearl_5pc.sfz" sha256="b07917893cc57bcbef2fd1b6e810edeb370616fd00ea872006e4726445557010" size="7872486" url="https://github.com/gaumondp/drumpersona-kits/releases/download/avl-drumkits-1.1/Black_Pearl_5pc.zip">
+      <Key none="true" piece="HighTom"/>
+      <Key key="47" piece="HighMidTom"/>
+      <Key none="true" piece="LowMidTom"/>
+      <Key key="60" piece="China"/>
+      <Key none="true" piece="CongaHigh"/>
+      <Key none="true" piece="CongaLow"/>
+      <Key none="true" piece="Bongo"/>
+      <Key key="64" piece="Maracas"/>
+      <Key none="true" piece="Ride2"/>
+      <Key key="61" piece="Rototom1"/>
+      <Key key="62" piece="Rototom2"/>
+      <Key key="63" piece="Rototom3"/>
+    </Kit>
     <Kit pieces="Crash1 Cowbell Tambourine CongaHigh CongaLow Maracas Claves HandClap Sticks HandDrum1Bass HandDrum1Open HandDrum1Slap HandDrum2Bass HandDrum2Open HandDrum3Bass HandDrum3Open Perc1Main Perc2Main Perc3Main Perc4Main Perc5Main Perc5Alt" families="Latin &amp; Brazilian|Caribbean &amp; African" format="sfz" id="f7sdamnv" name="Buskmans Holiday" nature="percussion" sfz="BUSKMANS_HOLIDAY_SFZ/Buskmans_Holiday.sfz" sha256="ed0108935710e210df1b016229167045fc025212df40082f34bf5061d6b9be82" size="21738818" url="https://github.com/gaumondp/drumpersona-kits/releases/download/avl-drumkits-sfz-2023/BUSKMANS_HOLIDAY_SFZ.zip">
       <Key none="true" piece="Kick"/>
       <Key none="true" piece="Kick2"/>

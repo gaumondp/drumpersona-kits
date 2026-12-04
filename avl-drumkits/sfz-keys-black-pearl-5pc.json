@@ -1,0 +1,5 @@
+{
+  "kit": "AVL Drumkits 1.1, Black Pearl 5pc (SFZ, the studiorack/avl-drumkits repository): the keys that are not General MIDI. Its three rototoms (61-63) play Rototom 1 to 3, its maracas (64) the Maracas. 0: no DrumPersona piece (the swish, the chokes, the ride shank): the piece on that General MIDI key does not play it.",
+  "keys": { "47": 48, "48": 0, "50": 0, "52": 0, "58": 0, "59": 0, "60": 52,
+            "61": "Rototom1", "62": "Rototom2", "63": "Rototom3", "64": 70 }
+}
