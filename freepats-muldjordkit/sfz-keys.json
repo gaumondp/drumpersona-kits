@@ -1,5 +1,5 @@
 {
-  "kit": "MuldjordKit (FreePats 2020-10-18), SFZ: each key of the kit and the General MIDI key of the piece it plays; the right ride (59), its bell (84) and the two snare rests (85, 86) have no DrumPersona piece and are not played.",
+  "kit": "MuldjordKit (FreePats 2020-10-18), SFZ: each key of the kit and the General MIDI key of the piece it plays; the right ride (59) plays Ride2; its bell (84) and the two snare rests (85, 86) have no DrumPersona piece and are not played.",
   "keys": {
     "48": 36, "49": 35, "50": 38, "51": 40, "52": 42, "53": 46, "54": 51, "55": 53,
     "56": 59, "57": 84, "58": 49, "59": 57, "60": 52, "61": 50, "62": 48, "63": 45,

@@ -143,7 +143,7 @@
   </Collection>
   <Collection id="freepats-muldjordkit" name="MuldjordKit (FreePats)" author="Lars Muldjord, FreePats"
               licence="CC-BY-4.0" source="https://freepats.zenvoid.org/Percussion/acoustic-drum-kit.html">
-    <Kit pieces="Kick Kick2 Snare SnareRimshot ClosedHat OpenHat HighTom HighMidTom LowTom FloorTom Ride RideBell Crash1 Crash2 China" families="Metal|Rock 90s-today|Prog" format="sfz" id="5yz7h1cb" name="MuldjordKit" nature="drums" sfz="MuldjordKit SFZ+FLAC-20201018/MuldjordKit 20201018.sfz" sha256="5cb2996c86d3b4df89e83ad753247a23944e9bc39e5e83c9f9b3fcff3c94fbeb" size="165138558" url="https://github.com/gaumondp/drumpersona-kits/releases/download/freepats-muldjordkit-sfz-2020-10-18/MuldjordKit-SFZ-FLAC-20201018.zip">
+    <Kit pieces="Kick Kick2 Snare SnareRimshot ClosedHat OpenHat HighTom HighMidTom LowTom FloorTom Ride RideBell Crash1 Crash2 China Ride2" families="Metal|Rock 90s-today|Prog" format="sfz" id="5yz7h1cb" name="MuldjordKit" nature="drums" sfz="MuldjordKit SFZ+FLAC-20201018/MuldjordKit 20201018.sfz" sha256="5cb2996c86d3b4df89e83ad753247a23944e9bc39e5e83c9f9b3fcff3c94fbeb" size="165138558" url="https://github.com/gaumondp/drumpersona-kits/releases/download/freepats-muldjordkit-sfz-2020-10-18/MuldjordKit-SFZ-FLAC-20201018.zip">
       <Key key="48" piece="Kick"/>
       <Key key="49" piece="Kick2"/>
       <Key key="50" piece="Snare"/>
@@ -159,6 +159,7 @@
       <Key key="58" piece="Crash1"/>
       <Key key="59" piece="Crash2"/>
       <Key key="60" piece="China"/>
+      <Key key="56" piece="Ride2"/>
       <Key none="true" piece="Splash"/>
       <Key none="true" piece="Cowbell"/>
       <Key none="true" piece="Tambourine"/>

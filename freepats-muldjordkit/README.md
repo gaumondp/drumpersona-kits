@@ -43,6 +43,7 @@ piece each key plays (as the General MIDI key of that piece); the index's
 | 53 | hi-hat open | OpenHat |
 | 54 | ride left | Ride |
 | 55 | ride bell left | RideBell |
+| 56 | ride right | Ride2 |
 | 58 | crash left | Crash1 |
 | 59 | crash right | Crash2 |
 | 60 | china | China |
@@ -51,5 +52,5 @@ piece each key plays (as the General MIDI key of that piece); the index's
 | 63 | tom 3 | LowTom |
 | 64 | tom 4 (floor) | FloorTom |
 
-Not played (no DrumPersona piece yet): 56 ride right, 57 ride bell right, 65
-and 66 snare rests. The kit has no pedal hi-hat.
+Not played (no DrumPersona piece yet): 57 ride bell right, 65 and 66 snare
+rests. The kit has no pedal hi-hat.
