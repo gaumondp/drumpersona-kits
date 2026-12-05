@@ -29,7 +29,7 @@
        plays (first on a pad named after its instrument, label=""), a drummer by the families of
        the styles that suggest it.
      A kit's id never changes and is never reused; its sha256 changes with a new version. -->
-<KitIndex schemaVersion="1" revision="3" updated="2026-12-04">
+<KitIndex schemaVersion="1" revision="4" updated="2026-12-05">
   <Collection id="avl-drumkits" name="AVL Drumkits" author="Glen MacArthur" licence="CC-BY-SA-3.0"
               source="https://www.bandshed.net/avldrumkits/">
     <Kit pieces="Kick Snare SnareRimshot SideStick ClosedHat PedalHat OpenHat HighMidTom LowTom FloorTom LowFloorTom Ride RideBell Crash1 Crash2 China Splash Cowbell Tambourine Maracas HandClap Sticks Snare2" families="Rock 50s-60s|Rock 70s|Blues &amp; Roots|Soul, Funk &amp; Gospel|Caribbean &amp; African" format="sfz" id="nemfgz5n" name="Black Pearl" nature="drums" sfz="BLACK_PEARL_2023_repack/Black_Pearl_2023_repack.sfz" sha256="1ab43270ce4ea5d8794e98b158210a566e431d7e76646ef778ebabafba807609" size="14176289" url="https://github.com/gaumondp/drumpersona-kits/releases/download/avl-drumkits-sfz-2023/BLACK_PEARL_2023_repack.zip">
@@ -72,7 +72,7 @@
       <Key key="61" piece="Maracas"/>
       <Key key="35" piece="Sticks"/>
     </Kit>
-    <Kit pieces="Kick Snare SnareRimshot SideStick ClosedHat PedalHat OpenHat HighMidTom LowTom FloorTom LowFloorTom Ride RideBell Crash1 Crash2 China Splash Cowbell Tambourine Maracas HandClap Snare2 Rototom1 Rototom2 Rototom3" families="Rock 70s|Rock 80s &amp; New Wave|Prog" format="sfz" id="agyx51vw" name="Black Pearl 5pc" nature="drums" sfz="Black_Pearl_5pc/Black_Pearl_5pc.sfz" sha256="b07917893cc57bcbef2fd1b6e810edeb370616fd00ea872006e4726445557010" size="7872486" url="https://github.com/gaumondp/drumpersona-kits/releases/download/avl-drumkits-1.1/Black_Pearl_5pc.zip">
+    <Kit pieces="Kick Snare SnareRimshot SideStick ClosedHat PedalHat OpenHat HighMidTom LowTom FloorTom LowFloorTom Ride RideBell Crash1 Crash2 China Splash Cowbell Tambourine Maracas HandClap Snare2 Rototom1 Rototom2 Rototom3" families="Rock 50s-60s|Rock 70s|Rock 80s &amp; New Wave|Prog" format="sfz" id="agyx51vw" name="Black Pearl 5pc" nature="drums" sfz="Black_Pearl_5pc/Black_Pearl_5pc.sfz" sha256="b07917893cc57bcbef2fd1b6e810edeb370616fd00ea872006e4726445557010" size="7872486" url="https://github.com/gaumondp/drumpersona-kits/releases/download/avl-drumkits-1.1/Black_Pearl_5pc.zip">
       <Key none="true" piece="HighTom"/>
       <Key key="47" piece="HighMidTom"/>
       <Key none="true" piece="LowMidTom"/>
